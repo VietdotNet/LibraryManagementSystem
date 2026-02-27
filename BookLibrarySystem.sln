@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BusinessObjects", "BusinessObjects\BusinessObjects.csproj", "{123C96AE-2E82-4865-8B4B-A69D55AD8F68}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataAccessObjects", "DataAccessObjects\DataAccessObjects.csproj", "{8C5742BA-8706-485D-B8E6-A304F2D8B507}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Repositories", "Repositories\Repositories.csproj", "{7268EE3E-3132-45E2-BEDE-300384E0985B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Services", "Services\Services.csproj", "{2052D75E-B417-4EB5-BDB3-96E9C7ECC7E6}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BookLibrary_Management_API", "BookLibarary_Management_API\BookLibrary_Management_API.csproj", "{8218D599-D88B-4BF9-AAEA-4A1132B69C36}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BookLibrary_Client", "BookLibarary_Client\BookLibrary_Client.csproj", "{3885C78C-AE13-4EFF-9416-0AF9127D0203}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "DataTransferObjects", "DataTransferObjects\DataTransferObjects.csproj", "{9F087DE6-D42E-476D-A82E-8A3F2A17F0A9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{123C96AE-2E82-4865-8B4B-A69D55AD8F68}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{123C96AE-2E82-4865-8B4B-A69D55AD8F68}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{123C96AE-2E82-4865-8B4B-A69D55AD8F68}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{123C96AE-2E82-4865-8B4B-A69D55AD8F68}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C5742BA-8706-485D-B8E6-A304F2D8B507}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C5742BA-8706-485D-B8E6-A304F2D8B507}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C5742BA-8706-485D-B8E6-A304F2D8B507}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C5742BA-8706-485D-B8E6-A304F2D8B507}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7268EE3E-3132-45E2-BEDE-300384E0985B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7268EE3E-3132-45E2-BEDE-300384E0985B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7268EE3E-3132-45E2-BEDE-300384E0985B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7268EE3E-3132-45E2-BEDE-300384E0985B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2052D75E-B417-4EB5-BDB3-96E9C7ECC7E6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2052D75E-B417-4EB5-BDB3-96E9C7ECC7E6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2052D75E-B417-4EB5-BDB3-96E9C7ECC7E6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2052D75E-B417-4EB5-BDB3-96E9C7ECC7E6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8218D599-D88B-4BF9-AAEA-4A1132B69C36}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8218D599-D88B-4BF9-AAEA-4A1132B69C36}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8218D599-D88B-4BF9-AAEA-4A1132B69C36}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8218D599-D88B-4BF9-AAEA-4A1132B69C36}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3885C78C-AE13-4EFF-9416-0AF9127D0203}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3885C78C-AE13-4EFF-9416-0AF9127D0203}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3885C78C-AE13-4EFF-9416-0AF9127D0203}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3885C78C-AE13-4EFF-9416-0AF9127D0203}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F087DE6-D42E-476D-A82E-8A3F2A17F0A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F087DE6-D42E-476D-A82E-8A3F2A17F0A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F087DE6-D42E-476D-A82E-8A3F2A17F0A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F087DE6-D42E-476D-A82E-8A3F2A17F0A9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {975EB92A-C99D-4EC9-B3F8-6E3723799CB7}
+	EndGlobalSection
+EndGlobal

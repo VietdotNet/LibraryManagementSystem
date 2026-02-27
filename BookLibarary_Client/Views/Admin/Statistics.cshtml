@@ -1,0 +1,74 @@
+﻿@model DataTransferObjects.StatisticsDTO
+
+<div class="container mt-4">
+    <h2>Thống kê thư viện</h2>
+    <div class="row">
+        <div class="col-md-3">
+            <div class="card text-white bg-primary mb-3">
+                <div class="card-header">Tổng số người dùng</div>
+                <div class="card-body">
+                    <h3 class="card-title">@Model.TotalUsers</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-success mb-3">
+                <div class="card-header">Tổng số quyển sách</div>
+                <div class="card-body">
+                    <h3 class="card-title">@Model.TotalBooks</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-warning mb-3">
+                <div class="card-header">Tổng số loại sách</div>
+                <div class="card-body">
+                    <h3 class="card-title">@Model.TotalBookCategories</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-danger mb-3">
+                <div class="card-header">Tổng tiền thu được từ phạt</div>
+                <div class="card-body">
+                    <h3 class="card-title">@Model.TotalFineAmount.ToString("C")</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <h2>Library Statistics</h2>
+
+    <table class="table">
+        <tr><th>Total Users</th><td>@Model.TotalUsers</td></tr>
+        <tr><th>Total Books</th><td>@Model.TotalBooks</td></tr>
+        <tr><th>Total Fine Amount</th><td>@Model.TotalFineAmount</td></tr>
+        <tr><th>Total Book Categories</th><td>@Model.TotalBookCategories</td></tr>
+    </table>
+
+    <h3>Borrow Records</h3>
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>Email</th>
+                <th>Return Date</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.BorrowDetails)
+            {
+                <tr>
+                    <td>@item.Email</td>
+                    <td>@item.ReturnDate</td>
+                    <td>@item.StatusName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+</div>
